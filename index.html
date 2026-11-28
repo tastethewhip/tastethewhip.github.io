@@ -12,7 +12,7 @@
     <div class="wrap">
       <p class="eyebrow">Horse racing data tools</p>
       <h1>Taste The Whip</h1>
-      <p class="lede">Free, open-source scrapers for UK &amp; Irish racing results and racecards, with a desktop app to browse and export everything to CSV or SQLite.</p>
+      <p class="lede">Free, open-source scrapers for UK &amp; Irish racing results and racecards, with a desktop app that keeps a raceform.csv results file up to date, picks probable winners, and browses and converts CSV, SQLite and Parquet.</p>
     </div>
   </header>
 
@@ -20,12 +20,13 @@
     <section class="project" aria-labelledby="sl-title">
       <div class="project-head">
         <h2 id="sl-title">Sporting Life Results Scraper</h2>
-        <span class="badge" id="version">v1.0.1</span>
+        <span class="badge" id="version">v3.0.0</span>
       </div>
-      <p>Scrapes UK/IRE (and international) horse racing results from sportinglife.com, with history going back to about 2004–05. It also pulls racecards for today, tomorrow and up to six days ahead.</p>
+      <p>Scrapes UK/IRE (and international) horse racing results from sportinglife.com, with history going back to about 2004–05. It also pulls racecards for today, tomorrow and up to six days ahead, keeps your raceform.csv up to date and ranks probable winners.</p>
 
       <div class="actions">
         <a class="btn primary" id="release-link" href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper/releases/latest">Download the package</a>
+        <a class="btn" href="Sporting-Life-Results-Scraper-3.0.0.zip" download>Download zip (v3.0.0)</a>
         <a class="btn" href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper">View the repo on GitHub</a>
       </div>
 
@@ -36,12 +37,16 @@
         <li><strong>Breeding</strong>: sire, dam and damsire from each horse's profile, cached for good.</li>
         <li><strong>Flexible CSV export</strong>: pick, reorder and rename columns; add blank columns to line up with other sheets.</li>
         <li><strong>Racing Post layout</strong>: one click matches the rpscrape column order so the two sources can be joined.</li>
-        <li><strong>Built-in viewers</strong> for very large CSVs and SQLite databases, plus CSV joining and CSV → SQLite.</li>
+        <li><strong>raceform.csv upkeep</strong>: add scraped results in the Racing Post layout and fill in late times and comments.</li>
+        <li><strong>Probable winners</strong>: ranks each race's runners with a model fitted to your raceform.csv, then checks the picks.</li>
+        <li><strong>Replays</strong>: watch a race's replay straight from its result.</li>
+        <li><strong>Built-in viewers</strong> for very large CSVs, SQLite databases and Parquet files, plus CSV joining and CSV / SQLite / Parquet conversion.</li>
+        <li><strong>Built-in help</strong> (F1) for every tab, and a View menu to hide the tabs you don't use.</li>
         <li><strong>Polite by default</strong>: requests are spaced at least 0.5 s apart and raw data is cached, so rescrapes are quick.</li>
       </ul>
 
       <h3>Quick start</h3>
-      <p>Needs Python with Tk (<code>sudo apt install python3-tk</code> on Ubuntu/Debian). Put the release files in one folder (or clone the repo), then:</p>
+      <p>Needs Python with Tk (<code>sudo apt install python3-tk</code> on Ubuntu/Debian). Unzip the package into a folder (or clone the repo) and put your <code>raceform.csv</code> in <code>raceform/form_2015-present/form_2015-present/</code>, then:</p>
 <pre><code>python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -51,7 +56,10 @@ python gui.py
 
 # results and racecards from the command line
 python sl_results.py --from 2026-10-01 --to 2026-10-07 --uk-ire
-python sl_racecards.py --tomorrow --uk-ire</code></pre>
+python sl_racecards.py --tomorrow --uk-ire
+
+# probable winners in the terminal
+python winners_cli.py --races data/cards_races_2026-11-28.csv</code></pre>
       <p class="note">Full setup notes, including pyenv, are in the <a href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper#readme">README</a>. Released under the GPL-3.0 licence.</p>
     </section>
     <section class="project" aria-labelledby="archive-title">
