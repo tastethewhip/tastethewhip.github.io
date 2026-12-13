@@ -168,3 +168,13 @@ footer {
   font-size: 0.9rem;
   padding-bottom: 40px;
 }
+
+.new {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  vertical-align: 0.1em;
+}

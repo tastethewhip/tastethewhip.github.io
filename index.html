@@ -20,13 +20,13 @@
     <section class="project" aria-labelledby="sl-title">
       <div class="project-head">
         <h2 id="sl-title">Sporting Life Results Scraper</h2>
-        <span class="badge" id="version">v3.0.0</span>
+        <span class="badge" id="version">v3.1.0</span>
       </div>
-      <p>Scrapes UK/IRE (and international) horse racing results from sportinglife.com, with history going back to about 2004–05. It also pulls racecards for today, tomorrow and up to six days ahead, keeps your raceform.csv up to date and ranks probable winners.</p>
+      <p>Scrapes UK/IRE (and international) horse racing results from sportinglife.com, with history going back to about 2004–05. It also pulls racecards for today, tomorrow and up to six days ahead, keeps your raceform.csv up to date and ranks probable winners. New in 3.1.0: a Football tab with live scores, league tables and historical results.</p>
 
       <div class="actions">
         <a class="btn primary" id="release-link" href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper/releases/latest">Download the package</a>
-        <a class="btn" href="Sporting-Life-Results-Scraper-3.0.0.zip" download>Download zip (v3.0.0)</a>
+        <a class="btn" href="Sporting-Life-Results-Scraper-3.1.0.zip" download>Download zip (v3.1.0)</a>
         <a class="btn" href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper">View the repo on GitHub</a>
       </div>
 
@@ -39,7 +39,8 @@
         <li><strong>Racing Post layout</strong>: one click matches the rpscrape column order so the two sources can be joined.</li>
         <li><strong>raceform.csv upkeep</strong>: add scraped results in the Racing Post layout and fill in late times and comments.</li>
         <li><strong>Probable winners</strong>: ranks each race's runners with a model fitted to your raceform.csv, then checks the picks.</li>
-        <li><strong>Replays</strong>: watch a race's replay straight from its result.</li>
+        <li><strong>Replays</strong>: watch a race's replay straight from its result (Racing TV, At The Races and Timeform).</li>
+        <li><strong>Football</strong> <span class="new">new</span>: live scores, fixtures, league tables and results back to about 2001 for the English and Scottish leagues and cups, the European competitions and the big European leagues, with auto-refresh, goal alerts and CSV export (free ESPN data, no account needed).</li>
         <li><strong>Built-in viewers</strong> for very large CSVs, SQLite databases and Parquet files, plus CSV joining and CSV / SQLite / Parquet conversion.</li>
         <li><strong>Built-in help</strong> (F1) for every tab, and a View menu to hide the tabs you don't use.</li>
         <li><strong>Polite by default</strong>: requests are spaced at least 0.5 s apart and raw data is cached, so rescrapes are quick.</li>
@@ -59,7 +60,12 @@ python sl_results.py --from 2026-10-01 --to 2026-10-07 --uk-ire
 python sl_racecards.py --tomorrow --uk-ire
 
 # probable winners in the terminal
-python winners_cli.py --races data/cards_races_2026-11-28.csv</code></pre>
+python winners_cli.py --races data/cards_races_2026-11-28.csv
+
+# football: watch today's scores, a league table, a season to CSV
+python football.py -w
+python football.py -t spl
+python football.py --from 2025-08-01 --to 2026-05-31 -l epl --csv epl.csv</code></pre>
       <p class="note">Full setup notes, including pyenv, are in the <a href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper#readme">README</a>. Released under the GPL-3.0 licence.</p>
     </section>
     <section class="project" aria-labelledby="archive-title">
@@ -110,7 +116,7 @@ python winners_cli.py --races data/cards_races_2026-11-28.csv</code></pre>
   </main>
 
   <footer class="wrap">
-    <p>More projects on <a href="https://github.com/tastethewhip">GitHub</a> · Hosted on GitHub Pages</p>
+    <p>More projects on <a href="https://github.com/tastethewhip">GitHub</a> · Hosted on GitHub Pages · Also at <a href="https://tastethewhip.gitlab.io/">tastethewhip.gitlab.io</a> (GitLab)</p>
   </footer>
 
   <script>
