@@ -20,13 +20,14 @@
     <section class="project" aria-labelledby="sl-title">
       <div class="project-head">
         <h2 id="sl-title">Sporting Life Results Scraper</h2>
-        <span class="badge" id="version">v3.3.3</span>
+        <span class="badge" id="version">v3.4.0</span>
       </div>
-      <p>Scrapes UK/IRE (and international) horse racing results from sportinglife.com, with history going back to about 2004–05. It also pulls racecards for today, tomorrow and up to six days ahead, keeps your raceform.csv up to date and ranks probable winners. It also has a Football tab with live scores, league tables and historical results. Football predictions give home / draw / away, correct score and half-time / full-time chances. New in 3.3: Scottish League One and Two are back on the Football and Football predictions tabs, from football-data.co.uk.</p>
+      <p>Scrapes UK/IRE (and international) horse racing results from sportinglife.com, with history going back to about 2004–05. It also pulls racecards for today, tomorrow and up to six days ahead, keeps your raceform.csv up to date and ranks probable winners. It also has a Football tab with live scores, league tables and historical results. Football predictions give home / draw / away, correct score and half-time / full-time chances. New in 3.4: live scores for Scottish League One and Two, using your own free API key.</p>
+      <p class="note"><strong>You need your own API key for live Scottish League One and Two scores.</strong> None is included. Make a free account at <a href="https://sportapi.ai">sportapi.ai</a>, create a key and paste it in with the <strong>SportAPI key…</strong> button on the Football tab. Don't share your key. Everything else works without one.</p>
 
       <div class="actions">
         <a class="btn primary" id="release-link" href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper/releases/latest">Download the package</a>
-        <a class="btn" href="Sporting-Life-Results-Scraper-3.3.3.zip" download>Download zip (v3.3.3)</a>
+        <a class="btn" href="Sporting-Life-Results-Scraper-3.4.0.zip" download>Download zip (v3.4.0)</a>
         <a class="btn" href="https://github.com/tastethewhip/Sporting-Life-Results-Scraper">View the repo on GitHub</a>
       </div>
 
@@ -40,8 +41,8 @@
         <li><strong>raceform.csv upkeep</strong>: add scraped results in the Racing Post layout and fill in late times and comments.</li>
         <li><strong>Probable winners</strong>: ranks each race's runners with a model fitted to your raceform.csv, then checks the picks.</li>
         <li><strong>Replays</strong>: watch a race's replay straight from its result, on Racing TV (a free login will do), At The Races or Sporting Life; right-click a race to choose.</li>
-        <li><strong>Football</strong>: live scores, fixtures, league tables and results back to about 2001 for the English and Scottish leagues and cups, the European competitions and the big European leagues, with auto-refresh, goal alerts and CSV export (free ESPN data, no account needed; Scottish League One and Two from football-data.co.uk). <strong>Add to footieform.csv</strong> keeps your football results file up to date.</li>
-        <li><strong>Football predictions</strong> <span class="new">new</span>: home / draw / away chances, the most likely correct score with a full correct-score grid, half-time / full-time double results, over/under and both teams to score for coming matches, from a Dixon-Coles model fitted to your football results, then checked against the scores. Scottish League One and Two come from football-data.co.uk, as ESPN no longer lists them.</li>
+        <li><strong>Football</strong> <span class="new">new</span>: live scores, fixtures, league tables and results back to about 2001 for the English and Scottish leagues and cups, the European competitions and the big European leagues, with auto-refresh, goal alerts and CSV export (free ESPN data, no account needed; live Scottish League One and Two scores need your own free SportAPI key). <strong>Add to footieform.csv</strong> keeps your football results file up to date.</li>
+        <li><strong>Football predictions</strong>: home / draw / away chances, the most likely correct score with a full correct-score grid, half-time / full-time double results, over/under and both teams to score for coming matches, from a Dixon-Coles model fitted to your football results, then checked against the scores. Scottish League One and Two, which ESPN no longer lists, come from SportAPI with your own key, or football-data.co.uk without one.</li>
         <li><strong>Built-in viewers</strong> for very large CSVs, SQLite databases and Parquet files, plus CSV joining and CSV / SQLite / Parquet conversion.</li>
         <li><strong>Built-in help</strong> (F1) for every tab, and a View menu to hide the tabs you don't use.</li>
         <li><strong>Polite by default</strong>: requests are spaced at least 0.5 s apart and raw data is cached, so rescrapes are quick.</li>

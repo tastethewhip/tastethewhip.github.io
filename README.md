@@ -1,6 +1,6 @@
 # Taste The Whip
 
-**Sporting Life Results Scraper 3.3.3**: [download the zip](https://tastethewhip.github.io/Sporting-Life-Results-Scraper-3.3.3.zip) · [release notes](https://github.com/tastethewhip/Sporting-Life-Results-Scraper/releases/tag/v3.3.3) · [repo](https://github.com/tastethewhip/Sporting-Life-Results-Scraper)
+**Sporting Life Results Scraper 3.4.0**: [download the zip](https://tastethewhip.github.io/Sporting-Life-Results-Scraper-3.4.0.zip) · [release notes](https://github.com/tastethewhip/Sporting-Life-Results-Scraper/releases/tag/v3.4.0) · [repo](https://github.com/tastethewhip/Sporting-Life-Results-Scraper)
 
 Website: **https://tastethewhip.github.io/** (also at **https://tastethewhip.gitlab.io/** on GitLab)
 
